@@ -2,8 +2,8 @@ name: job-agent
 
 on:
   workflow_dispatch:
-  # schedule:
-  #   - cron: "15 6 * * *"   # codziennie 7:15 czasu polskiego zimą (cron jest w UTC)
+  schedule:
+    - cron: "15 6 * * *"   # codziennie 7:15 czasu polskiego zimą (cron jest w UTC)
 
 jobs:
   run:

@@ -161,6 +161,8 @@ Gmail setup (one time):
 
 The scheduled run (`.github/workflows/run.yml`) uses these repository secrets: `GROQ_API_KEY`, `SHEET_ID`, `SERVICE_ACCOUNT_JSON`, `GMAIL_TOKEN_JSON` (contents of `gmail-token.json`) and `SKILLS_YAML`. Files are recreated from secrets at the start of the run; nothing secret is stored in the repository.
 
+`SKILLS_YAML` is a copy of `profile/skills.yaml`; update the secret whenever the file changes, otherwise scheduled runs score offers against the old profile. It runs daily at 06:15 UTC and can also be started manually from the Actions tab.
+
 ## Roadmap
 
 - **v1 (early December 2026):** daily scheduled run in GitHub Actions, verified by three consecutive automatic runs.
