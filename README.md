@@ -40,7 +40,7 @@ flowchart LR
 | Google Sheets output (deduplicated against existing rows) | done |
 | Gmail input (read-only; processed mails tracked in the sheet) | done |
 | Mail type recognition (alerts processed, ads and repeats skipped) | done |
-| Daily scheduled run in GitHub Actions | in progress |
+| Daily scheduled run in GitHub Actions | done |
 
 ## Evaluation
 
